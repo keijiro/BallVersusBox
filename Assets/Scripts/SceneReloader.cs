@@ -6,7 +6,7 @@ sealed class SceneReloader : MonoBehaviour
 {
     async Awaitable Start()
     {
-        while (!Mouse.current.leftButton.wasReleasedThisFrame)
+        while (!Pointer.current.press.wasReleasedThisFrame)
             await Awaitable.NextFrameAsync();
 
         await Awaitable.NextFrameAsync();

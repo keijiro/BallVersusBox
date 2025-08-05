@@ -2,7 +2,7 @@ using UnityEngine;
 using Unity.Mathematics;
 using Random = Unity.Mathematics.Random;
 
-sealed class SpawnBehavior : MonoBehaviour
+sealed class Spawner : MonoBehaviour
 {
     [field:SerializeField] public GameObject[] Prefabs = null;
     [field:SerializeField] public int3 Dimensions = 10;

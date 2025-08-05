@@ -915,9 +915,9 @@ MonoBehaviour:
   - {fileID: 3308764923425908313, guid: 80da32bd75c58a1449b405229a631729, type: 3}
   - {fileID: 3308764923425908313, guid: 752e1c9ad60e0422f962c6a215499a81, type: 3}
   Dimensions:
-    x: 16
-    y: 16
-    z: 16
+    x: 12
+    y: 12
+    z: 12
   Interval: 0.24
   RandomSeed: 12345
 --- !u!4 &1510334870

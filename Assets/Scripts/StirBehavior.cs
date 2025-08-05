@@ -10,7 +10,7 @@ sealed class StirBehavior : MonoBehaviour
 
     void FixedUpdate()
     {
-        var elapsed = Time.time;
+        var elapsed = Time.timeSinceLevelLoad;
 
         var freq = Frequency * math.float3(0.8f, 0.9f, 1.1f);
         var time = freq * (elapsed + 1000);

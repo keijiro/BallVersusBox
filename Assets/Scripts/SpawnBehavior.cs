@@ -4,13 +4,17 @@ using Random = Unity.Mathematics.Random;
 
 sealed class SpawnBehavior : MonoBehaviour
 {
-    [field:SerializeField] public GameObject Prefab = null;
+    [field:SerializeField] public GameObject[] Prefabs = null;
     [field:SerializeField] public int3 Dimensions = 10;
     [field:SerializeField] public float Interval = 0.1f;
     [field:SerializeField] public uint RandomSeed = 12345;
 
+    static int _spawnCount;
+
     void Start()
     {
+        var prefab = Prefabs[_spawnCount++ % Prefabs.Length];
+
         var totalCount = Dimensions.x * Dimensions.y * Dimensions.z;
 
         var rand = new Random(RandomSeed);
@@ -26,7 +30,7 @@ sealed class SpawnBehavior : MonoBehaviour
 
                     var r = rand.NextQuaternionRotation();
 
-                    var go = Instantiate(Prefab, p, r);
+                    var go = Instantiate(prefab, p, r);
                 }
     }
 }
